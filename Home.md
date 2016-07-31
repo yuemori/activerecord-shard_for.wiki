@@ -28,3 +28,4 @@ Sharding rule is adopt pluggable structer. This rule can be easy to change! (see
 - [Sharding with Replication](Sharding with Replication)
 - [Using Syntax](Using Syntax)
 - [Connection Router (Built-in, Plugin)](Connection Router)
+- [Distkey Support Instance Method](Distkey Support Instance Method)
