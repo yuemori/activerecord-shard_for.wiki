@@ -1,5 +1,3 @@
-# Getting Started
-
 Add additional database connection config to database.yml.
 
 ```yaml
