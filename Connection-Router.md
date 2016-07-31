@@ -22,3 +22,43 @@ class Character < ActiveRecord::Base
   def_distkey :shard_no
 end
 ```
+
+## Implement Plugin
+
+Reference a interface to [HashModuloRouter](https://github.com/yuemori/activerecord-shard_for/blob/master/lib/activerecord/shard_for/hash_modulo_router.rb), [DistkeyRouter](https://github.com/yuemori/activerecord-shard_for/blob/master/lib/activerecord/shard_for/distkey_router.rb) and [ConnectionRouter](https://github.com/yuemori/activerecord-shard_for/blob/master/lib/activerecord/shard_for/connection_router.rb).
+
+Example, simple modulo router:
+
+```ruby
+class SimpleModuloRouter < ActiveRecord::ShardFor::ConnectionRouter
+  def route(key)
+    key.to_i % connection_count
+  end
+end
+```
+
+Your initializer for activerecord-shard_for might be like this:
+
+```ruby
+ActiveRecord::ShardFor.configure do |config|
+  config.register_connection_router(:modulo, SimpleModuloRouter)
+end
+```
+
+And specify router in your AR model.
+
+```ruby
+class User < ActiveRecord::Base
+  include ActiveRecord::ShardFor::Model
+  use_cluster :user, :modulo
+  def_distkey :id
+
+  def self.generate_unique_id
+    # Implement to generate unique id
+  end
+
+  before_put do |attributes|
+    attributes[:id] = generate_unique_id unless attributes[:id]
+  end
+end
+```
