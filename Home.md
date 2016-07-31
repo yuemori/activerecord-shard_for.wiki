@@ -1,16 +1,12 @@
 # Welcome to the activerecord-shard_for wiki!
 
-## Concept
+## Goal and Concept
 
-`activerecord-shard_for` have 3 concepts.
-
-- simple
-- small
-- pluggable
+Our goal have three concepts.
 
 ### Simple
 
-This idea principal take over from `mixed_gauge`, and `activerecord-sharding`. `activerecord-shard_for` needs minimum and simply of settings.
+Easy and simply to setting.This idea principal take over from `mixed_gauge`, and `activerecord-sharding`.
 
 ### Small
 
