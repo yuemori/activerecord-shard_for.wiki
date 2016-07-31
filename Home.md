@@ -6,4 +6,4 @@
 
 - [Parallel Queries](Parallel Queries)
 - [Callback](Callback)
-- [Range Sharding](Range Sharding)
+- [Range Key Sharding](Range Key Sharding)
