@@ -12,7 +12,7 @@ end
 
 More example. Symbol access by `using`:
 
-```
+```ruby
 ActiveRecord::ShardFor.configure do |config|
   config.define_cluster(:user) do |cluster|
     cluster.register(:user1, :production_user_001)
