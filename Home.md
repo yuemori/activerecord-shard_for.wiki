@@ -20,10 +20,11 @@ Small dependency and Small code.
 
 Sharding rule is adopt pluggable structer. This rule can be easy to change! (see: [Connection Router](Connection Router))
 
+## Examples
 
 [Getting Started](Getting Started)
 
-## Adcanced
+### Adcanced
 
 - [Parallel Queries](Parallel Queries)
 - [Callback](Callback)
