@@ -8,3 +8,4 @@
 - [Callback](Callback)
 - [Range Key Sharding](Range Key Sharding)
 - [Sharding with Replication](Sharding with Replication)
+- [Using Syntax](Using Syntax)
