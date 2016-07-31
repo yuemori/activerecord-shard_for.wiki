@@ -30,11 +30,11 @@ end
 User.using(:user1).create(name: 'alice')
 
 # trancation
-user = User.using(:user1)
-user.transaction do
-  user.create(name: 'alice')
-  user.create(name: 'bob')
-  user.create(name: 'charlie')
+shard = User.using(:user1)
+shard.transaction do
+  shard.create(name: 'alice')
+  shard.create(name: 'bob')
+  shard.create(name: 'charlie')
 end
 
 # with relication
