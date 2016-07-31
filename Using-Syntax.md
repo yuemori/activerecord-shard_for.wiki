@@ -29,6 +29,14 @@ end
 
 User.using(:user1).create(name: 'alice')
 
+# trancation
+user = User.using(:user1)
+user.transaction do
+  user.create(name: 'alice')
+  user.create(name: 'bob')
+  user.create(name: 'charlie')
+end
+
 # with relication
 UserReadonly.using(:user1) do |readonly|
   user_ids = readonly.where(name: 'alice').pluck(:id)
