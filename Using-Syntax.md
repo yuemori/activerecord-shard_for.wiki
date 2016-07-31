@@ -21,9 +21,9 @@ ActiveRecord::ShardFor.configure do |config|
   end
 
   config.define_cluster(:user_readonly) do |cluster|
-    cluster.register(:user1, :development_user_readonly_001)
-    cluster.register(:user2, :development_user_readonly_002)
-    cluster.register(:user3, :development_user_readonly_003)
+    cluster.register(:user1, :production_user_readonly_001)
+    cluster.register(:user2, :production_user_readonly_002)
+    cluster.register(:user3, :production_user_readonly_003)
   end
 end
 
