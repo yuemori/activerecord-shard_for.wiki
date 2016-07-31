@@ -61,5 +61,4 @@ class User < ActiveRecord::Base
     attributes[:id] = generate_unique_id unless attributes[:id]
   end
 end
-
 ```
