@@ -1,6 +1,6 @@
 If you need to advanced connection routing, implement router class and register this.
 
-## Embeded routers
+## Built-in routers
 
 |name|class|description|
 |:---:|:---:|:---|
