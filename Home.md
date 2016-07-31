@@ -4,4 +4,5 @@
 
 ## Adcanced
 
+- [Parallel Queries](Parallel Queries)
 - [Callback](Callback)
